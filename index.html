@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>马丁的早晨</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 背景装饰 -->
+    <div class="bg-decoration">
+        <div class="cloud">☁️</div>
+        <div class="cloud">☁️</div>
+        <div class="cloud">☁️</div>
+        <div class="cloud">☁️</div>
+        <div class="star">⭐</div>
+        <div class="star">✨</div>
+        <div class="star">⭐</div>
+        <div class="star">✨</div>
+        <div class="star">⭐</div>
+        <div class="star">✨</div>
+    </div>
+
+    <!-- 主容器 -->
+    <div class="container">
+        <!-- 顶部标题栏 -->
+        <header class="header">
+            <h1 class="title">🌅 马丁的早晨 🌤️</h1>
+            <button class="settings-btn" id="settingsBtn">⚙️ 设置</button>
+        </header>
+
+        <!-- 聊天界面 -->
+        <div class="chat-container" id="chatContainer">
+            <div class="messages-area" id="messagesArea">
+                <div class="welcome-message">
+                    <div class="welcome-icon">☀️</div>
+                    <div class="welcome-text">你好，美好的一天从早上开始，我能够为你做些什么？</div>
+                    <div class="quick-tags">
+                        <button class="quick-tag" data-question="帮我设计今天的穿搭">帮我设计今天的穿搭</button>
+                        <button class="quick-tag" data-question="帮我想想早上吃什么">帮我想想早上吃什么</button>
+                        <button class="quick-tag" data-question="每日一句正念暗示">每日一句正念暗示</button>
+                    </div>
+                </div>
+            </div>
+            <div class="input-area">
+                <textarea 
+                    id="messageInput" 
+                    placeholder="输入您的消息..."
+                    rows="1"
+                ></textarea>
+                <button class="send-btn" id="sendBtn">发送</button>
+            </div>
+        </div>
+
+        <!-- 设置面板 -->
+        <div class="settings-panel" id="settingsPanel">
+            <div class="settings-content">
+                <h2>⚙️ API 配置</h2>
+                <div class="form-group">
+                    <label for="apiUrl">API 地址</label>
+                    <input type="text" id="apiUrl" placeholder="https://api.example.com">
+                </div>
+                <div class="form-group">
+                    <label for="apiKey">API 密钥</label>
+                    <input type="password" id="apiKey" placeholder="输入您的 API 密钥">
+                </div>
+                <div class="form-group">
+                    <label for="modelName">模型名称</label>
+                    <input type="text" id="modelName" placeholder="例如: gpt-3.5-turbo">
+                </div>
+                <button class="save-btn" id="saveConfigBtn">保存配置</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
